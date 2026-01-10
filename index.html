@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Microsite</title>
+  </head>
+
+  <body>
+    <!-- Custom Cursor (desktop only) -->
+  <div class="cursor">
+  <span class="cursor__ring" aria-hidden="true"></span>
+  <span class="cursor__label">MOVE ME</span>
+</div>
+
+
+    <header class="nav" id="siteNav">
+      <div class="nav__inner">
+        <a class="nav__brand" href="#section-1" aria-label="Go to top"></a>
+
+        <nav class="nav__links" aria-label="Primary navigation">
+          <a class="nav__link" href="#section-1">OUR STORY</a>
+          <a class="nav__link" href="#section-2">WHAT WE OFFER</a>
+          <a class="nav__link" href="#section-3">MEMORIES</a>
+          <a class="nav__link" href="#section-4">COMMUNITY</a>
+          <a class="nav__link" href="#section-5">SHOW TIME</a>
+        </nav>
+
+        <button class="nav__toggle" type="button" aria-label="Open menu" aria-expanded="false">
+          <span class="nav__toggleLine"></span>
+          <span class="nav__toggleLine"></span>
+        </button>
+      </div>
+
+      <div class="nav__panel" hidden>
+        <a class="nav__panelLink" href="#section-1">OUR STORY</a>
+        <a class="nav__panelLink" href="#section-2">WHAT WE OFFER</a>
+        <a class="nav__panelLink" href="#section-3">MEMORIES</a>
+        <a class="nav__panelLink" href="#section-4">COMMUNITY</a>
+        <a class="nav__panelLink" href="#section-5">SHOW TIME</a>
+      </div>
+    </header>
+
+    <!-- Background image layer -->
+    <div class="bg bg--image" id="bgImage"></div>
+
+    <!-- Smoke overlay -->
+    <canvas class="smoke" id="smoke" aria-hidden="true"></canvas>
+
+    <!-- 3D stage (ONE ONLY) -->
+    <div id="stage" class="stage" aria-hidden="true">
+      <canvas class="webgl"></canvas>
+    </div>
+
+    <!-- SECTION 1 -->
+    <section class="panel panel--image" id="section-1">
+      <!-- Big title behind model -->
+      <div class="heroTitle" aria-hidden="true">
+        <div class="heroTitle__left">
+          <div class="heroTitle__word heroTitle__word--the">THE</div>
+          <div class="heroTitle__word heroTitle__word--city">CITY</div>
+        </div>
+
+        <div class="heroTitle__right">
+          <div class="heroTitle__word heroTitle__word--of">OF</div>
+          <div class="heroTitle__word heroTitle__word--joy">JOY</div>
+        </div>
+      </div>
+
+      <!-- Left tagline -->
+      <div class="heroTagline" aria-label="Beraria H tagline">
+        Beraria H.<br />
+        Biggest Restaurant.<br />
+        From Romania.
+      </div>
+
+      <!-- Top-right description -->
+      <div class="heroDescription">
+        More than a venue.<br />
+        A living atmosphere built around music, community,<br />
+        and shared nights.
+      </div>
+    </section>
+
+  <!-- SECTION 2: 200vh chapter -->
+<section id="section-2" class="panel panel--chapter">
+  <div class="chapterTitle" aria-hidden="true">
+    <!-- LEFT -->
+    <div class="chapterTitle__left">
+      <div class="chapterWord chapterWord--where">WHERE</div>
+      <div class="chapterWord chapterWord--nights">NIGHTS</div>
+    </div>
+
+    <!-- RIGHT -->
+    <div class="chapterTitle__right">
+      <div class="chapterWord chapterWord--turn">TURN</div>
+      <div class="chapterWord chapterWord--into">INTO</div>
+      <div class="chapterWord chapterWord--memories">MEMORIES</div>
+    </div>
+  </div>
+
+  <!-- Small texts like in your screenshot -->
+  <p class="chapterCopy chapterCopy--left">
+    Every night is built around energy,<br />
+    community, and shared joy. <br />
+     <br />
+    Beraria H is more than a venue. It’s a
+    place where music, people, and
+    moments come together.
+  </p>
+
+
+  <!-- TAGS (the orange rectangles) -->
+<div class="tagBox" aria-hidden="true">
+  <button class="tag" type="button">INTERNATIONAL ARTISTS</button>
+  <button class="tag" type="button">NATIONAL ARTISTS</button>
+  <button class="tag" type="button">LIVE SHOWS</button>
+  <button class="tag" type="button">MUSIC</button>
+  <button class="tag" type="button">QUALITY BEER</button>
+  <button class="tag" type="button">DELICIOUS FOOD</button>
+</div>
+
+</section>
+
+<!-- SECTION 3: your “3D section” starts AFTER the 200vh chapter -->
+<section id="section-3" class="panel">
+  <div class="content">
+   
+  </div>
+</section>
+
+<section id="section-4" class="panel">...</section>
+
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
