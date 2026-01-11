@@ -1,0 +1,79 @@
+1) Tech stack (what this project uses)
+
+This microsite is built using:
+
+- Vite (development server + build tool)
+
+- Three.js (3D intro scene + 3D model rendering)
+
+- GSAP (scroll-based animations and triggers)
+
+Use-case:
+
+- Three.js handles the 3D statue intro experience.
+
+- GSAP controls scroll transitions and movement timing.
+
+- Vite bundles the project and outputs a production build.
+
+2) Requirements to run the project
+
+To run this project locally, IT needs:
+
+- Node.js (required because Vite runs in Node)
+
+- A package manager: npm (default, works with this setup)
+
+3) Install dependencies
+
+From the project root, run:
+
+npm install
+
+This reads package.json and installs:
+
+- three
+
+- gsap
+
+- vite
+
+4) Run in development mode (local)
+
+Start the dev server:
+
+npm run dev
+
+This will:
+
+- launch Vite dev server
+
+- enable fast refresh while editing code
+
+- serve the site in the browser (Vite will show the local URL in terminal)
+
+5) Build for production
+
+To generate a deployable version:
+
+npm run build
+
+This creates a /dist folder containing:
+
+- optimized HTML/CSS/JS bundles
+
+- ready-to-upload files for deployment
+
+6) Preview the production build locally
+
+To test the real production build before uploading:
+
+npm run preview
+
+This runs the build from /dist locally to confirm:
+
+- it loads correctly
+
+- performance feels stable
+
+- assets paths work correctly
